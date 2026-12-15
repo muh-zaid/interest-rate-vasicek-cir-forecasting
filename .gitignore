@@ -1,0 +1,18 @@
+# Downloaded data (recreate with scripts/download_dgs10.py)
+data/DGS10.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
